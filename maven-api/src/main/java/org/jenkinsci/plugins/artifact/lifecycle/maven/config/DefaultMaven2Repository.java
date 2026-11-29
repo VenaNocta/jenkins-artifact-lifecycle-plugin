@@ -116,7 +116,7 @@ public class DefaultMaven2Repository extends AArtifactRepository
 	}
 
 	@DataBoundSetter
-	public void setUri(@NonNull String uri) {
+	public void setUri(@CheckForNull String uri) {
 		final URIBuilder builder;
 		try {
 			builder = URIBuilder.fromString(uri);
